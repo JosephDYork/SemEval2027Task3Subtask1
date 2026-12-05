@@ -1,0 +1,40 @@
+[project]
+name = "naturallanguageprocessing2026group2"
+version = "0.1.0"
+description = "Group 2's repository for UC-NLP's SemEval-2027 project"
+requires-python = ">=3.13"
+dependencies = [
+    "fastparquet>=2024.11.0",
+    "hdbscan>=0.8.41",
+    "matplotlib>=3.11.2",
+    "pandas>=3.0.6",
+    "scikit-learn>=1.9.1",
+    "sentencepiece>=0.2.1",
+    "torch>=2.14.1",
+    "transformers>=5.18.0",
+    "requests>=2.34.2",
+    "umap-learn>=0.5.11",
+    "numpy>=2.5.3",
+    "tqdm",
+    "joblib>=1.6.0",
+    "threadpoolctl>=3",
+    "mdutils>=1.8.1",
+    "google-genai>=3.6.1",
+    "python-dotenv>=1.2.4",
+    "httpx>=0.28.1",
+]
+
+[tool.pyright]
+venvPath = "."
+venv = ".venv"
+
+[tool.ty.environment]
+root = ["."]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu130" }
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true
